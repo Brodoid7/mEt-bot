@@ -1,0 +1,9 @@
+{
+  "name": "met-police-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "engines": { "node": ">=20.12" },
+  "scripts": { "start": "node index.js" },
+  "dependencies": { "discord.js": "14.22.1" }
+}
